@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ISRPO_lab9_Delegate", "ISRPO_lab9_Delegate\ISRPO_lab9_Delegate.csproj", "{7897E08A-3DCA-45F7-B631-CCE89A39668F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7897E08A-3DCA-45F7-B631-CCE89A39668F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7897E08A-3DCA-45F7-B631-CCE89A39668F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7897E08A-3DCA-45F7-B631-CCE89A39668F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7897E08A-3DCA-45F7-B631-CCE89A39668F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {66F3D1BB-7220-45A2-A944-A8FB4D462C66}
+	EndGlobalSection
+EndGlobal
